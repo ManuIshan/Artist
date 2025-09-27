@@ -1,0 +1,263 @@
+*{
+  font-family: "Inter Tight", sans-serif;
+}
+.w1{
+    font-size: 50px !important;
+}
+.f1{
+    font-size: 20px;
+}.article-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.article-card {
+  background: transparent !important;
+}
+
+.article-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.category {
+  font-weight: bold;
+  color: #0077cc;
+}
+
+.article-title {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #333;
+}
+.www{
+  width: 200px !important;
+}
+.stay-inspired-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.stay-inspired-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000;
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 1550px;
+  height: 550px;
+  color: #fff;
+}
+
+.stay-inspired-text {
+  flex: 1;
+  max-width: 400px;
+}
+
+.stay-inspired-text h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.stay-inspired-text p {
+  color: #b0b0b0;
+  margin-bottom: 20px;
+}
+
+.stay-inspired-form {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.email-input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid gray;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  background: transparent;
+  color: white;
+}
+
+.submit-btn {
+  background: #8102dc;
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  height: 50px;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #7b04b2;
+}
+
+.stay-inspired-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.stay-inspired-image img {
+  max-width: 100%;
+  height: 850px !important;
+  border-radius: 12px;
+}
+/* Cards */
+.article-card {
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.article-image {
+  width: 100%;
+  object-fit: cover;
+}
+
+.article-content {
+  background-color: black;
+  color: white;
+  width: 100%;
+}
+
+/* Author Info */
+.author-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+/* Stay Inspired Section */
+.stay-inspired-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+
+
+.stay-inspired-text {
+  flex: 1;
+}
+
+.stay-inspired-image {
+  flex: 1;
+}
+
+.stay-inspired-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+
+/* Form */
+.stay-inspired-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.email-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.submit-btn {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+
+@media (max-width: 992px) {
+  .stay-inspired-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .stay-inspired-image {
+    margin-top: 20px;
+  }
+
+  .stay-inspired-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .email-input, .submit-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .stay-inspired-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .stay-inspired-text p,
+  .stay-inspired-text small {
+    font-size: 0.9rem;
+  }
+
+  .stay-inspired-box {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .email-input, .submit-btn {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+}
+@media (max-width: 992px) {
+  .article-col {
+    flex: 0 0 100%; 
+    max-width: 100%;
+  }
+
+  .article-image {
+    height: 220px; 
+  }
+}
+
+
+@media (max-width: 576px) {
+  .article-image {
+    height: 180px; 
+  }
+
+  .article-content {
+    padding: 10px;
+  }
+
+  .article-content h6 {
+    font-size: 1rem;
+  }
+
+  .article-content .text-secondary {
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,11 @@
+:root {
+  background-color: rgba(213, 217, 208, 1)
+;
+
+}
+*{
+  font-family: "Inter Tight", sans-serif;
+}
+body {
+  overflow-x: hidden;
+}

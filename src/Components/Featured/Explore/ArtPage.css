@@ -1,0 +1,278 @@
+.artpage-container {
+  margin-top: 50px;
+  padding: 0 20px;
+}
+
+.mainhead {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+.inline-img {
+  height: 1em;       
+  vertical-align: middle;
+  object-fit: contain;
+}
+.artpage-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Heading stays in one line */
+.mainhead {
+  font-weight: 600;
+  display: inline-flex;      /* inline-flex to keep in one line */
+  align-items: center;
+  gap: 10px;
+  font-size: 3rem; /* default heading size */
+  flex-wrap: nowrap;          /* prevent wrapping */
+  white-space: nowrap;        /* prevent wrapping on smaller screens */
+}
+
+.inline-img {
+  height: 1em;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+/* Card styling */
+.custom-card {
+  border-radius: 12px;
+  overflow: hidden;
+  width: 450px;
+}
+
+/* Only image zooms on hover */
+.card-media-wrapper {
+  overflow: hidden;
+}
+
+.card-img {
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card-media-wrapper:hover .card-img {
+  transform: scale(1.05);
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.avatar-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.card-body {
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Responsive heading */
+@media (max-width: 1200px) {
+  .mainhead {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .mainhead {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainhead {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .mainhead {
+    font-size: 1.4rem;
+  }
+}
+
+/* Responsive card image */
+@media (max-width: 768px) {
+  .card-img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 576px) {
+  .card-img {
+    height: 150px;
+  }
+}
+.stay-inspired-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.stay-inspired-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000;
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 1550px;
+  height: 550px;
+  color: #fff;
+}
+
+.stay-inspired-text {
+  flex: 1;
+  max-width: 400px;
+}
+
+.stay-inspired-text h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.stay-inspired-text p {
+  color: #b0b0b0;
+  margin-bottom: 20px;
+}
+
+.stay-inspired-form {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.email-input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid gray;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  background: transparent;
+  color: white;
+}
+
+.submit-btn {
+  background: #8102dc;
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  height: 50px;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #7b04b2;
+}
+
+.stay-inspired-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.stay-inspired-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.stay-inspired-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+
+
+.stay-inspired-text {
+  flex: 1;
+}
+
+.stay-inspired-image {
+  flex: 1;
+}
+
+.stay-inspired-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+
+/* Form */
+.stay-inspired-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.email-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.submit-btn {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+@media (max-width: 992px) {
+  .stay-inspired-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .stay-inspired-image {
+    margin-top: 20px;
+  }
+
+  .stay-inspired-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .email-input, .submit-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .stay-inspired-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .stay-inspired-text p,
+  .stay-inspired-text small {
+    font-size: 0.9rem;
+  }
+
+  .stay-inspired-box {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .email-input, .submit-btn {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+}
